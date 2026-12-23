@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap');
+
+:root { --page: #ffffff; --ink: #14231d; --soft: #54665e; --line: #d5dfda; --green: #0b6b4a; --tint: #eef6f2; }
+@media (prefers-color-scheme: dark) {
+  :root { --page: #0e1613; --ink: #e8f0ec; --soft: #a3b5ac; --line: #2a3a33; --green: #6fd3a8; --tint: #16221d; }
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1.0625rem/1.8 'IBM Plex Sans Arabic', system-ui, sans-serif; }
+header, main, footer { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+a { color: var(--green); text-underline-offset: .25em; }
+a:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+
+header { padding-top: 4rem; padding-bottom: 2rem; }
+h1, h2 { font-family: Amiri, serif; font-weight: 700; }
+h1 { margin: 0; font-size: clamp(4.5rem, 20vw, 8rem); line-height: 1.25; color: var(--green); }
+h2 { margin: 3.5rem 0 1rem; font-size: 2.25rem; line-height: 1.4; }
+h3 { margin: 0 0 .5rem; font-size: 1.125rem; }
+.lead { max-width: 32rem; font-size: 1.25rem; }
+.button { display: inline-block; margin-inline-end: 1rem; padding: .5rem 1.5rem; border-radius: .5rem; background: var(--green); color: var(--page); font-weight: 600; text-decoration: none; }
+
+article { padding: 1.75rem 0; border-top: 1px solid var(--line); }
+pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.code { font: 1.5rem/2 Amiri, serif; }
+.label { margin: 1rem 0 .25rem; color: var(--soft); font-size: .9375rem; }
+.output, .shell { padding: 1rem 1.25rem; border-radius: .5rem; background: var(--tint); }
+.output { font: inherit; }
+.shell { font: .9375rem/1.9 ui-monospace, Menlo, monospace; }
+footer { margin-top: 4rem; padding-top: 1.5rem; padding-bottom: 3rem; color: var(--soft); }
