@@ -1,0 +1,21 @@
+name: Pages
+on:
+  push: { branches: [main] }
+permissions: { contents: write }
+concurrency: pages
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./test.sh
+      - name: Put the site on the gh-pages branch
+        run: |
+          git fetch -q origin gh-pages
+          git worktree add -q build/pages -B gh-pages origin/gh-pages
+          cp site/* build/pages/
+          cd build/pages
+          git add .
+          git diff --cached --quiet && exit 0
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Publish $GITHUB_SHA"
+          git push -q origin gh-pages
