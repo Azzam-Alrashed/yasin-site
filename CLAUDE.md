@@ -1,12 +1,13 @@
-# <Project name>
+# yasin-site
 
-<One line: what this project does.>
+The website of the Yasin language. `موقع.يس`, a Yasin program, writes `site/index.html`.
 
 ## Commands
-- Setup: `mise install`
+- Build: `./build.sh`
 - Check everything (run before saying done): `mise run check`
-- Tests: `mise run test`  ·  Single test: `<fill in>`
-- Lint/format: `mise run lint`
 
 ## Gotchas
-<!-- Things an agent would get wrong from reading the code. Add one each time you correct Claude twice. -->
+- `site/index.html` is generated and not committed. Edit `موقع.يس`.
+- A Yasin text «…» must stay on one line, and a condition can only start a sentence.
+- Example output comes from running the example. Never type it by hand.
+- GitHub Pages serves the `gh-pages` branch.

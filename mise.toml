@@ -1,12 +1,8 @@
-[tools]
-# node = "lts"
-# python = "3.13"
-
 [tasks.test]
-run = "echo 'TODO: add test command' "
+run = "./test.sh"
 
 [tasks.lint]
-run = "echo 'TODO: add lint command'"
+run = "bash -n build.sh test.sh"
 
 [tasks.check]
 depends = ["lint", "test"]
